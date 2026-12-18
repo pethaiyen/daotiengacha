@@ -1,0 +1,1 @@
+{"name":"discord-card-gacha","private":true,"workspaces":["apps/*","packages/*"],"scripts":{"dev":"npm run dev -w @game/web","build":"npm run build -w @game/web && npm run typecheck -w @game/api","check:assets":"node scripts/check-assets.mjs","test":"npm run test -w @game/api"}}
